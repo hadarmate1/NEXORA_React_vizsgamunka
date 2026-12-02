@@ -1,0 +1,4 @@
+import { NavLink } from 'react-router-dom';
+import { groups, paths } from '../routes';
+import { brand, sidebarBottom } from '../legacy/markup';
+export default function Navbar() { return <aside className="sidebar" id="sidebar"><div dangerouslySetInnerHTML={{__html:brand}} />{groups.map((group,i)=><div key={i}><div className="sidebar-label">{i===0?'FŐMENÜ':'FIÓK'}</div><nav className="navigation">{group.map(item=><NavLink key={item.id} end={item.id==='dashboard'} to={paths[item.id]} data-page={item.id} className={({isActive})=>`nav-item ${item.id==='admin'?'admin-only':''} ${isActive?'active':''}`} hidden={['admin','orders','profile','bulk','licenses'].includes(item.id)}><span>{item.icon}</span>{item.label}</NavLink>)}</nav></div>)}<div className="sidebar-bottom" dangerouslySetInnerHTML={{__html:sidebarBottom.replace(/^<div class="sidebar-bottom">|<\/div>$/g,'')}} /></aside>; }

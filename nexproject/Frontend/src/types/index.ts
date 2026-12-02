@@ -1,0 +1,2 @@
+export interface Product { id: number; name: string; category: string; description?: string; image?: string; price?: number | string; processor?: string; memory?: string; storage?: string; graphics?: string; stock?: number; manufacturer?: string; model?: string; }
+declare global { interface Window { nexoraNavigate: (page: string) => void; nexoraDetail: (id: number) => void; nexoraActivate?: (page: string) => boolean; nexoraAddProduct?: (id: number) => void; } }

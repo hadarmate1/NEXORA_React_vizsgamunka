@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.0",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
